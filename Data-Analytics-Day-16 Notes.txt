@@ -1,0 +1,66 @@
+Machine Learning Basics for Data Analytics:
+========================================
+
+1️⃣ Introduction to Machine Learning (ML):
+===================================
+What it is: ML is the science of making computers learn from data without being explicitly programmed.
+
+Why it matters: Data analysts can use ML to make predictions, detect patterns, and automate decisions.
+
+Example: Predicting customer churn from past purchase behavior.
+
+
+2️⃣ Types of Machine Learning:
+=========================
+Supervised Learning – Model learns from labeled data (input + output given).
+
+Example: Predicting house prices based on historical data.
+
+Unsupervised Learning – Model finds hidden patterns in unlabeled data.
+
+Example: Customer segmentation based on buying habits.
+
+Reinforcement Learning – Model learns by trial and error.
+
+Example: Training a game AI to win.
+
+
+3️⃣ Key ML Terminology:
+====================
+Dataset – Collection of data points.
+
+Features – Input variables.
+
+Labels – Target variable (only in supervised learning).
+
+Model – Algorithm trained on data.
+
+Training & Testing – Splitting data to teach and evaluate the model.
+
+
+4️⃣ Common Algorithms for Analysts:
+==============================
+Linear Regression – Predict continuous values.
+
+Logistic Regression – Predict categories (yes/no).
+
+Decision Trees – Split data into branches for decisions.
+
+K-Means Clustering – Group similar data points.
+
+
+5️⃣ Real-World Case Study: Predicting Sales:
+===================================
+Goal: Use past sales data to predict next month’s revenue.
+
+Steps:
+
+Collect sales data.
+
+Clean and preprocess data.
+
+Choose algorithm (e.g., Linear Regression).
+
+Train and test the model.
+
+Deploy and monitor predictions.
